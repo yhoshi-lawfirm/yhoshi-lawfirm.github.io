@@ -2,7 +2,7 @@
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 *,*::before,*::after{box-sizing:inherit}
 body{margin:0;background:var(--bg);color:var(--fg);font:400 16px/1.9 var(--body);transition:background .3s,color .3s;color-scheme:light}
-body[data-t=top],body[data-t=bunya],body[data-t=hiyo]{--bg:#FBEBD3;--fg:#4A2A1A;--ac:#C4552B;--card:#FFF6E8;--line:#E6C79B;--sub:#7A4F36;--body:"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;--head:"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;--onac:#fff}
+body[data-t=top],body[data-t=bunya],body[data-t=hiyo],body[data-t=privacy]{--bg:#FBEBD3;--fg:#4A2A1A;--ac:#C4552B;--card:#FFF6E8;--line:#E6C79B;--sub:#7A4F36;--body:"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;--head:"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;--onac:#fff}
 body[data-t=keiji]{--bg:#0F1B33;--fg:#E8E4D8;--ac:#E3B45C;--card:#182848;--line:#33466E;--sub:#A9B4CC;--body:"Noto Sans JP",sans-serif;--head:"Shippori Mincho","Hiragino Mincho ProN",serif;--onac:#0F1B33}
 body[data-t=rikon]{--bg:#F8E9EE;--fg:#4A2A38;--ac:#A8466B;--card:#FFF6F9;--line:#E7BFCD;--sub:#7D4F61;--body:"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;--head:"Shippori Mincho",serif;--onac:#fff}
 body[data-t=souzoku]{--bg:#E9EEDF;--fg:#26382A;--ac:#4B6B47;--card:#F6F8F0;--line:#C2CFB0;--sub:#51654F;--body:"Noto Sans JP",sans-serif;--head:"Shippori Mincho",serif;--onac:#fff}
