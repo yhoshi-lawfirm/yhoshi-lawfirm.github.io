@@ -25,7 +25,7 @@
 - [保釈・刑事裁判・執行猶予](https://yhoshi-lawfirm.github.io/keiji-hoshaku.html): 保釈の仕組みと保証金、刑事裁判の流れ、裁判員裁判、拘禁刑・罰金・執行猶予の違い、判決後の手続を解説します。
 - [性犯罪](https://yhoshi-lawfirm.github.io/keiji-seihanzai.html): 不同意性交等、不同意わいせつ、痴漢、盗撮など性犯罪事件の特徴、刑の重さ、示談・不起訴を目指す対処法を解説します。
 - [家族が逮捕されたとき](https://yhoshi-lawfirm.github.io/keiji-kazoku.html): ご家族が逮捕されたときに、最初にすべきこと、面会(接見)や差入れのルール、勤務先・学校への対応を解説します。
-- [親権・共同親権・面会交流](https://yhoshi-lawfirm.github.io/rikon-shinken.html): 2026年4月1日施行の共同親権、親権者の決め方、単独親権との違い、面会交流のルールと進め方を解説します。
+- [親権・共同親権・親子交流](https://yhoshi-lawfirm.github.io/rikon-shinken.html): 2026年4月1日施行の共同親権、親権者の決め方、単独親権との違い、親子交流のルールと進め方を解説します。
 - [養育費・婚姻費用](https://yhoshi-lawfirm.github.io/rikon-yoikuhi.html): 養育費・婚姻費用の算定表の使い方、法定養育費(月2万円)、先取特権、養育費が支払われないときの差押えまでの手順を解説します。
 - [財産分与・年金分割・慰謝料](https://yhoshi-lawfirm.github.io/rikon-zaisan.html): 財産分与の対象と2分の1の考え方、退職金・不動産・住宅ローンの扱い、年金分割、離婚・不貞(不倫)の慰謝料、請求期限を解説します。
 - [離婚調停・離婚裁判](https://yhoshi-lawfirm.github.io/rikon-chotei.html): 離婚調停の申立て方法(収入印紙1,200円)、必要書類、当日の流れ、離婚裁判の流れと期間、離婚の種類と届出期限を解説します。
@@ -51,6 +51,7 @@
 - [取扱分野の一覧](https://yhoshi-lawfirm.github.io/bunya.html)
 - [弁護士費用](https://yhoshi-lawfirm.github.io/hiyo.html): 法律相談料と分野ごとの着手金・報酬金の目安
 - [面談のご予約](https://yhoshi-lawfirm.github.io/yoyaku.html)
+- [アクセス](https://yhoshi-lawfirm.github.io/access.html): 所在地、地図、中野駅からの案内
 
 ## 弁護士について
 弁護士・星雄介は財閥系総合商社出身の理系の弁護士。上智大学法学部および法科大学院の非常勤講師、大学受験予備校の物理講師も務める。予備校で培った、人前で話し、わかりやすく伝える力が強み。
