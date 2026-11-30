@@ -55,3 +55,7 @@
 
 ## 全文
 - [全ページの全文テキスト](https://yhoshi-lawfirm.com/llms-full.txt)
+
+## コラム
+- [コラム一覧](https://yhoshi-lawfirm.com/column.html): 各分野の法律の話題を条文・判例とともに解説するコラム(毎日更新)。
+- [拘禁刑と執行猶予の新ルール](https://yhoshi-lawfirm.com/column-kokinkei.html): 2025年6月1日から懲役・禁錮が拘禁刑に一本化。再度の執行猶予の拡大(刑法25条2項)と猶予期間経過後の取消し(刑法27条)を解説。

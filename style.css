@@ -115,3 +115,22 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 @media(min-width:701px){nav#nav{font-size:28px;gap:4px 28px;flex-wrap:nowrap}nav#nav a{white-space:nowrap}nav#nav .dm a{font-size:18px}}
 @media(min-width:701px) and (max-width:960px){nav#nav{font-size:min(28px,calc((100vw - 120px)/34))}}
 .ph2b{clear:right;margin-top:70px}.box{display:flow-root}@media(max-width:700px){.ph2b{margin-top:8px}}
+
+/* コラム */
+.jobun{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--ac);border-radius:0 8px 8px 0;padding:14px 18px;margin:14px 0;font-size:15px;line-height:1.9}
+.jobun cite{display:block;font-style:normal;font-weight:700;color:var(--sub);font-size:14px;margin-bottom:4px}
+.jobun p{margin:0}
+.fig{margin:18px 0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
+.fig svg{display:block;width:100%;height:auto;max-width:860px;margin:0 auto}
+.fig figcaption{font-size:14px;color:var(--sub);margin-top:8px;text-align:center}
+.point{background:var(--card);border:2px solid var(--ac);border-radius:10px;padding:14px 20px;margin:18px 0}
+.point b.h{display:block;color:var(--ac);font:700 17px var(--head);margin-bottom:4px}
+.point ul{margin:4px 0 0;padding-left:1.3em}
+.tag{display:inline-block;font-size:13px;font-weight:700;line-height:1.6;padding:1px 10px;border-radius:999px;background:var(--ac);color:var(--onac,#fff);margin-right:8px;vertical-align:1px}
+.clist{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.clist a{display:block;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px 20px;color:var(--fg);text-decoration:none}
+.clist a b{display:block;font:700 19px/1.6 var(--head);color:var(--ac);margin:6px 0 4px}
+.clist a span.d{font-size:14px;color:var(--sub)}
+.clist a span.s{display:block;font-size:15px;color:var(--sub);line-height:1.8}
+.refs{font-size:14px;color:var(--sub);padding-left:1.3em}
+.refs li{margin:4px 0}
