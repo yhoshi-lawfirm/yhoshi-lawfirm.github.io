@@ -111,3 +111,4 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 @media(max-width:800px){.herotop h1{white-space:nowrap}.herotop h1 .kt{margin-right:-.6em}}
 @media(max-width:700px){header .logo{width:100%;text-align:center}}
 @media(max-width:700px){nav#nav{display:flex;flex-wrap:wrap;justify-content:space-evenly;gap:0 8px;font-size:min(26px,calc((100vw - 56px)/15.2))}nav#nav::after{content:"";flex-basis:100%;order:2}nav#nav>:nth-child(-n+3){order:1}nav#nav>:nth-child(n+4){order:3}nav#nav a,nav#nav .dd>a{font-size:inherit;padding:6px 0;line-height:1.4;white-space:nowrap}}
+@media(max-width:700px){.callout .cs{display:block;margin-top:.7em}.callout .cs:first-of-type{margin-top:.3em}}
