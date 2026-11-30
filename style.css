@@ -109,3 +109,4 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 @media(max-width:800px){.herotop .firm,.herotop h1{align-self:center;text-align:center}}
 .ph3{float:right;width:min(32%,200px);height:auto;border-radius:10px;margin:0 0 14px 22px}@media(max-width:700px){.ph3{width:38%;margin:0 0 10px 14px}}
 @media(max-width:800px){.herotop h1{white-space:nowrap}.herotop h1 .kt{margin-right:-.6em}}
+@media(max-width:700px){header .logo{width:100%;text-align:center}}
