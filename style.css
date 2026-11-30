@@ -114,3 +114,4 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 @media(max-width:700px){.callout .cs{display:block;margin-top:.7em}.callout .cs:first-of-type{margin-top:.3em}}
 @media(min-width:701px){nav#nav{font-size:28px;gap:4px 28px;flex-wrap:nowrap}nav#nav a{white-space:nowrap}nav#nav .dm a{font-size:18px}}
 @media(min-width:701px) and (max-width:960px){nav#nav{font-size:min(28px,calc((100vw - 120px)/34))}}
+.ph2b{clear:right;margin-top:70px}.box{display:flow-root}@media(max-width:700px){.ph2b{margin-top:8px}}
