@@ -106,5 +106,5 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .fee{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:0 0 14px}.fee div{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:14px 18px}.fee b{display:block;font-size:15px;color:var(--sub)}.fee span{display:block;font:700 22px/1.5 var(--head);color:var(--fg)}
 @media(max-width:700px){.fee{grid-template-columns:1fr}.fee span{font-size:20px}}
 @media(max-width:700px){body[data-t=top] .callout{padding:18px 16px}}
-@media(max-width:800px){.herotop .firm{align-self:center;text-align:center}}
+@media(max-width:800px){.herotop .firm,.herotop h1{align-self:center;text-align:center}}
 .ph3{float:right;width:min(32%,200px);height:auto;border-radius:10px;margin:0 0 14px 22px}@media(max-width:700px){.ph3{width:38%;margin:0 0 10px 14px}}
