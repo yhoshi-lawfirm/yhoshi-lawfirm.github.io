@@ -134,3 +134,21 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .clist a span.s{display:block;font-size:15px;color:var(--sub);line-height:1.8}
 .refs{font-size:14px;color:var(--sub);padding-left:1.3em}
 .refs li{margin:4px 0}
+/* 復習クイズ */
+.quiz{counter-reset:q;margin:18px 0}
+.quiz .q{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 20px;margin:0 0 16px}
+.quiz .q>p{margin:0 0 10px;font-weight:700;line-height:1.8}
+.quiz .q>p:before{counter-increment:q;content:"Q" counter(q) ". ";color:var(--ac)}
+.quiz .ch{display:grid;gap:8px}
+.quiz button{display:block;width:100%;text-align:left;font:400 15px/1.7 var(--body);color:var(--fg);background:var(--bg);border:2px solid var(--line);border-radius:8px;padding:10px 14px;cursor:pointer}
+.quiz button:hover:not(:disabled){border-color:var(--ac)}
+.quiz button:disabled{cursor:default}
+.quiz button.ok{border-color:#2E9E5B;background:rgba(46,158,91,.14)}
+.quiz button.ng{border-color:#D0473A;background:rgba(208,71,58,.14)}
+.quiz button.ok:after{content:"  ○ 正解";font-weight:700;color:#2E9E5B}
+.quiz button.ng:after{content:"  × 不正解";font-weight:700;color:#D0473A}
+body[data-t=keiji] .quiz button.ok:after{color:#6FD59A}body[data-t=keiji] .quiz button.ng:after{color:#FF8A7E}
+.quiz .ex{display:none;margin-top:12px;padding:12px 16px;border-left:4px solid var(--ac);background:var(--bg);border-radius:0 8px 8px 0;font-size:15px;line-height:1.9}
+.quiz .ex.on{display:block}
+.quiz .ex b.r{display:block;margin-bottom:2px}
+.quiz .again{margin-top:8px;font-size:14px;background:none;border:0;color:var(--ac);text-decoration:underline;padding:0;width:auto;cursor:pointer}
