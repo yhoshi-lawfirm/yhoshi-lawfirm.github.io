@@ -172,4 +172,4 @@ header .fz .fzi{margin:0;padding:0;background:none;border:0;box-shadow:none}
 header .fz button{min-height:38px;padding:6px 12px;font-size:18px}
 @media(max-width:700px){header .fz{justify-content:center;font-size:16px}header .fz button{min-height:34px;min-width:48px;font-size:16px;padding:4px 10px}}
 header .fz{order:-1;justify-content:flex-end;margin-bottom:-4px}
-@media(max-width:700px){header .fz{justify-content:flex-end}}
+@media(max-width:700px){header .fz{order:0;justify-content:center;margin-bottom:0}}
