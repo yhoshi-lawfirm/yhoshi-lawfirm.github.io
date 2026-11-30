@@ -155,3 +155,4 @@ body[data-t=keiji] .quiz button.ok:after{color:#6FD59A}body[data-t=keiji] .quiz 
 /* メニューにコラムを追加(7項目)したことに伴う調整 */
 @media(min-width:961px){nav#nav{font-size:clamp(18px,calc((100vw - 470px)/37),28px)}}
 @media(max-width:700px){nav#nav{font-size:min(24px,calc((100vw - 64px)/19.5))}nav#nav>:nth-child(-n+4){order:1}nav#nav>:nth-child(n+5){order:3}}
+footer a{white-space:nowrap}
