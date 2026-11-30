@@ -40,4 +40,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://yhoshi-lawfirm.github.io/sitemap.xml
+Sitemap: https://yhoshi-lawfirm.com/sitemap.xml

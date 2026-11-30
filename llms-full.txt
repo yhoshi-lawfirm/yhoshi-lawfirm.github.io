@@ -1,7 +1,7 @@
 # 星雄介法律事務所 全文
 
 # 星雄介法律事務所｜東京・中野の弁護士｜刑事事件・講師業・離婚・相続・行政事件・学校問題
-URL: https://yhoshi-lawfirm.github.io/
+URL: https://yhoshi-lawfirm.com/
 
 星雄介法律事務所
 まずはお話を
@@ -176,7 +176,7 @@ JR中央線・総武線、東京メトロ東西線「中野駅」南口 徒歩5�
 ---
 
 # 刑事事件の弁護士相談｜逮捕・示談・不起訴・少年事件｜星雄介法律事務所(東京・中野)
-URL: https://yhoshi-lawfirm.github.io/keiji.html
+URL: https://yhoshi-lawfirm.com/keiji.html
 
 トップ ／ 刑事事件
 
@@ -815,7 +815,7 @@ URL: https://yhoshi-lawfirm.github.io/keiji.html
 ---
 
 # 講師業｜法教育の授業・法務研修の講師依頼｜弁護士 星雄介(東京・中野)
-URL: https://yhoshi-lawfirm.github.io/koshi.html
+URL: https://yhoshi-lawfirm.com/koshi.html
 
 トップ ／ 講師業
 
@@ -958,7 +958,7 @@ PTAや教職員向けの講演
 ---
 
 # 離婚・男女問題の弁護士相談｜親権・養育費・財産分与・慰謝料｜星雄介法律事務所(東京・中野)
-URL: https://yhoshi-lawfirm.github.io/rikon.html
+URL: https://yhoshi-lawfirm.com/rikon.html
 
 トップ ／ 離婚・男女問題
 
@@ -1480,7 +1480,7 @@ SNSへの書き込みなど、感情的な発信は控える
 ---
 
 # 相続・遺言の弁護士相談｜遺産分割・遺留分・相続放棄｜星雄介法律事務所(東京・中野)
-URL: https://yhoshi-lawfirm.github.io/souzoku.html
+URL: https://yhoshi-lawfirm.com/souzoku.html
 
 トップ ／ 相続・遺言
 
@@ -1986,7 +1986,7 @@ URL: https://yhoshi-lawfirm.github.io/souzoku.html
 ---
 
 # 行政事件の弁護士相談｜審査請求・取消訴訟・情報公開｜星雄介法律事務所(東京・中野)
-URL: https://yhoshi-lawfirm.github.io/gyosei.html
+URL: https://yhoshi-lawfirm.com/gyosei.html
 
 トップ ／ 行政事件
 
@@ -2415,7 +2415,7 @@ URL: https://yhoshi-lawfirm.github.io/gyosei.html
 ---
 
 # 学校問題の弁護士相談｜いじめ・重大事態・学校との交渉｜星雄介法律事務所(東京・中野)
-URL: https://yhoshi-lawfirm.github.io/gakko.html
+URL: https://yhoshi-lawfirm.com/gakko.html
 
 トップ ／ 学校問題
 
@@ -2824,7 +2824,7 @@ SNSのメッセージ	画面を保存します。URLや投稿日時、相手の�
 ---
 
 # 取扱分野｜刑事事件・講師業・離婚・相続・行政事件・学校問題｜星雄介法律事務所
-URL: https://yhoshi-lawfirm.github.io/bunya.html
+URL: https://yhoshi-lawfirm.com/bunya.html
 
 取扱分野
 
@@ -2848,7 +2848,7 @@ URL: https://yhoshi-lawfirm.github.io/bunya.html
 ---
 
 # 弁護士費用・法律相談料｜初回30分5,500円(税込)｜星雄介法律事務所(東京・中野)
-URL: https://yhoshi-lawfirm.github.io/hiyo.html
+URL: https://yhoshi-lawfirm.com/hiyo.html
 
 弁護士費用
 
@@ -2978,7 +2978,7 @@ URL: https://yhoshi-lawfirm.github.io/hiyo.html
 ---
 
 # アクセス｜中野駅徒歩5分｜星雄介法律事務所(東京・中野の弁護士)
-URL: https://yhoshi-lawfirm.github.io/access.html
+URL: https://yhoshi-lawfirm.com/access.html
 
 アクセス
 
@@ -3013,7 +3013,7 @@ Googleマップで開く
 ---
 
 # 面談のご予約｜星雄介法律事務所(東京・中野)
-URL: https://yhoshi-lawfirm.github.io/yoyaku.html
+URL: https://yhoshi-lawfirm.com/yoyaku.html
 
 面談のご予約
 
@@ -3034,7 +3034,7 @@ URL: https://yhoshi-lawfirm.github.io/yoyaku.html
 ---
 
 # 個人情報保護方針｜星雄介法律事務所(東京・中野)
-URL: https://yhoshi-lawfirm.github.io/privacy.html
+URL: https://yhoshi-lawfirm.com/privacy.html
 
 個人情報保護方針
 
@@ -3109,7 +3109,7 @@ URL: https://yhoshi-lawfirm.github.io/privacy.html
 ---
 
 # 少年事件の弁護士相談｜流れ・処分・特定少年の扱い｜星雄介法律事務所
-URL: https://yhoshi-lawfirm.github.io/keiji-shonen.html
+URL: https://yhoshi-lawfirm.com/keiji-shonen.html
 
 少年事件について
 20歳未満の方が起こした事件は成人の刑事事件とは異なる、少年法による手続で扱われます。少年法の目的は罰を与えることよりも少年の健全な成長を助け、立ち直りを支えること(更生)です。そのため、手続の進み方や結論の出し方が成人の事件と大きく異なります。お子さんが事件を起こしたと知った保護者の方は、強い不安を感じられると思います。まず全体の見通しを知ることが落ち着いて対応する第一歩になります。
@@ -3170,7 +3170,7 @@ URL: https://yhoshi-lawfirm.github.io/keiji-shonen.html
 ---
 
 # 逮捕されたらどうなる?勾留・起訴までの流れと弁護士の役割｜星雄介法律事務所
-URL: https://yhoshi-lawfirm.github.io/keiji-taiho.html
+URL: https://yhoshi-lawfirm.com/keiji-taiho.html
 
 逮捕の種類と逮捕されない場合(在宅事件)
 種類内容
@@ -3229,7 +3229,7 @@ URL: https://yhoshi-lawfirm.github.io/keiji-taiho.html
 ---
 
 # 刑事事件の示談｜進め方・示談金・不起訴への影響｜星雄介法律事務所
-URL: https://yhoshi-lawfirm.github.io/keiji-jidan.html
+URL: https://yhoshi-lawfirm.com/keiji-jidan.html
 
 示談について
 示談とは加害者と被害者の間で謝罪と被害の回復について話し合い、合意することです。示談が成立すると被害者が処罰を望まない意思や、被害が回復されたことが検察官や裁判所の判断で、重要な事情になります。
@@ -3254,7 +3254,7 @@ URL: https://yhoshi-lawfirm.github.io/keiji-jidan.html
 ---
 
 # 保釈と刑事裁判の流れ｜執行猶予・実刑・拘禁刑の違い｜星雄介法律事務所
-URL: https://yhoshi-lawfirm.github.io/keiji-hoshaku.html
+URL: https://yhoshi-lawfirm.com/keiji-hoshaku.html
 
 不起訴・起訴・略式手続
 結果内容
@@ -3317,7 +3317,7 @@ URL: https://yhoshi-lawfirm.github.io/keiji-hoshaku.html
 ---
 
 # 不同意性交等・不同意わいせつ・痴漢・盗撮の弁護士相談｜星雄介法律事務所
-URL: https://yhoshi-lawfirm.github.io/keiji-seihanzai.html
+URL: https://yhoshi-lawfirm.com/keiji-seihanzai.html
 
 1. 性犯罪(不同意性交等・不同意わいせつ・痴漢・盗撮など)
 項目内容
@@ -3333,7 +3333,7 @@ URL: https://yhoshi-lawfirm.github.io/keiji-seihanzai.html
 ---
 
 # 家族が逮捕されたときの対応｜面会・差入れ・弁護士への連絡｜星雄介法律事務所
-URL: https://yhoshi-lawfirm.github.io/keiji-kazoku.html
+URL: https://yhoshi-lawfirm.com/keiji-kazoku.html
 
 家族が逮捕されたときの対応
 まず情報を確認する逮捕された警察署や容疑の内容を確認します。わからない場合は、警察署に問い合わせます。
@@ -3359,7 +3359,7 @@ URL: https://yhoshi-lawfirm.github.io/keiji-kazoku.html
 ---
 
 # 親権・共同親権・親子交流とは｜2026年4月施行の改正民法を解説｜星雄介法律事務所
-URL: https://yhoshi-lawfirm.github.io/rikon-shinken.html
+URL: https://yhoshi-lawfirm.com/rikon-shinken.html
 
 親権
 未成年の子の身の回りの世話や教育(監護)と財産の管理を行う権利と責任です。2026年4月1日から、離婚後も父母の両方が親権者となる共同親権を選べるようになりました。話し合いで決まらない場合は、家庭裁判所が子の利益を考えて判断します。
@@ -3393,7 +3393,7 @@ DVや虐待の恐れがある場合など、共同親権がお子さんの利益
 ---
 
 # 養育費・婚姻費用の決め方と不払いへの対処｜算定表・法定養育費｜星雄介法律事務所
-URL: https://yhoshi-lawfirm.github.io/rikon-yoikuhi.html
+URL: https://yhoshi-lawfirm.com/rikon-yoikuhi.html
 
 養育費
 子どもが自立するまでに必要な生活費や教育費です。裁判所が公表している養育費算定表を基準にして父母双方の収入などを踏まえて決めます。進学費用などの特別な出費は別途、話し合います。
@@ -3421,7 +3421,7 @@ URL: https://yhoshi-lawfirm.github.io/rikon-yoikuhi.html
 ---
 
 # 財産分与・年金分割・慰謝料の考え方｜不貞(不倫)の請求と時効｜星雄介法律事務所
-URL: https://yhoshi-lawfirm.github.io/rikon-zaisan.html
+URL: https://yhoshi-lawfirm.com/rikon-zaisan.html
 
 財産分与
 婚姻中に夫婦が協力して築いた財産を分け合う制度です。名義にかかわらず対象になります。
@@ -3481,7 +3481,7 @@ URL: https://yhoshi-lawfirm.github.io/rikon-zaisan.html
 ---
 
 # 離婚調停・離婚裁判の流れ｜費用・必要書類・期間｜星雄介法律事務所
-URL: https://yhoshi-lawfirm.github.io/rikon-chotei.html
+URL: https://yhoshi-lawfirm.com/rikon-chotei.html
 
 離婚の3つの方法
 協議離婚夫婦が話し合って合意し、離婚届を提出します。費用がかからず最も多い方法です。条件は口約束にせず離婚協議書にまとめます。
@@ -3537,7 +3537,7 @@ URL: https://yhoshi-lawfirm.github.io/rikon-chotei.html
 ---
 
 # DV・別居・離婚前の準備｜保護命令・証拠・離婚後の手続｜星雄介法律事務所
-URL: https://yhoshi-lawfirm.github.io/rikon-dv.html
+URL: https://yhoshi-lawfirm.com/rikon-dv.html
 
 DV・モラハラへの対応
 身の危険がある場合は、離婚の話し合いよりも安全の確保が先です。警察、配偶者暴力相談支援センター、シェルターなどに相談してください。裁判所に接近を禁止する保護命令を申し立てる方法もあります。証拠としてけがの写真、診断書、相談の記録、メッセージなどを残しておくことが助けになります。
@@ -3586,7 +3586,7 @@ SNSへの書き込みなど、感情的な発信は控える
 ---
 
 # 相続放棄の手続・期限・注意点｜3か月以内に判断｜星雄介法律事務所
-URL: https://yhoshi-lawfirm.github.io/souzoku-hoki.html
+URL: https://yhoshi-lawfirm.com/souzoku-hoki.html
 
 相続放棄・限定承認
 単純承認相続放棄限定承認
@@ -3606,7 +3606,7 @@ URL: https://yhoshi-lawfirm.github.io/souzoku-hoki.html
 ---
 
 # 遺留分とは｜割合の早見表と遺留分侵害額請求の進め方｜星雄介法律事務所
-URL: https://yhoshi-lawfirm.github.io/souzoku-iryubun.html
+URL: https://yhoshi-lawfirm.com/souzoku-iryubun.html
 
 遺留分とは(割合・請求の方法)
 遺留分は一定の相続人に最低限保障された取り分です。遺言で特定の人にすべての財産を渡すと書かれていても、遺留分を持つ相続人はその人に対して金銭の支払いを、請求できます(遺留分侵害額請求)。
@@ -3637,7 +3637,7 @@ URL: https://yhoshi-lawfirm.github.io/souzoku-iryubun.html
 ---
 
 # 遺言書の書き方と種類｜自筆証書・公正証書・法務局保管｜星雄介法律事務所
-URL: https://yhoshi-lawfirm.github.io/souzoku-yuigon.html
+URL: https://yhoshi-lawfirm.com/souzoku-yuigon.html
 
 遺言書の種類
 自筆証書遺言公正証書遺言
@@ -3675,7 +3675,7 @@ URL: https://yhoshi-lawfirm.github.io/souzoku-yuigon.html
 ---
 
 # 遺産分割の進め方｜協議書・調停・特別受益・寄与分｜星雄介法律事務所
-URL: https://yhoshi-lawfirm.github.io/souzoku-bunkatsu.html
+URL: https://yhoshi-lawfirm.com/souzoku-bunkatsu.html
 
 遺産分割でもめやすいポイント
 論点内容
@@ -3730,7 +3730,7 @@ URL: https://yhoshi-lawfirm.github.io/souzoku-bunkatsu.html
 ---
 
 # 相続登記の義務化・相続税の基礎知識・預貯金の仮払い｜星雄介法律事務所
-URL: https://yhoshi-lawfirm.github.io/souzoku-fudosan.html
+URL: https://yhoshi-lawfirm.com/souzoku-fudosan.html
 
 不動産の相続で気をつけたいこと
 制度・問題内容
@@ -3765,7 +3765,7 @@ URL: https://yhoshi-lawfirm.github.io/souzoku-fudosan.html
 ---
 
 # 相続手続の流れと期限の一覧｜死亡届から相続登記まで｜星雄介法律事務所
-URL: https://yhoshi-lawfirm.github.io/souzoku-nagare.html
+URL: https://yhoshi-lawfirm.com/souzoku-nagare.html
 
 相続とは
 相続は亡くなった方(被相続人)の財産や借金などを特定の人(相続人)が引き継ぐ手続です。悲しみの中で短い期間に多くの手続を進めなければなりません。期限が決まっている手続が多く期限を過ぎると、選べなくなる手段もあります。全体の流れをあらかじめ知っておくことが大切です。
@@ -3837,7 +3837,7 @@ URL: https://yhoshi-lawfirm.github.io/souzoku-nagare.html
 ---
 
 # 審査請求と取消訴訟の流れ・期限｜行政処分に不服があるとき｜星雄介法律事務所
-URL: https://yhoshi-lawfirm.github.io/gyosei-fufuku.html
+URL: https://yhoshi-lawfirm.com/gyosei-fufuku.html
 
 処分とは
 「処分」とは行政機関が法律に基づいて国民の権利や義務に、直接影響を与える行為です。次のようなものが典型です。
@@ -3924,7 +3924,7 @@ URL: https://yhoshi-lawfirm.github.io/gyosei-fufuku.html
 ---
 
 # 情報公開請求・国家賠償請求・住民訴訟のやり方｜星雄介法律事務所
-URL: https://yhoshi-lawfirm.github.io/gyosei-joho.html
+URL: https://yhoshi-lawfirm.com/gyosei-joho.html
 
 情報公開請求・個人情報開示請求
 国や自治体が持っている文書は原則として請求により、開示される仕組みがあります。処分の理由や判断の経緯を知るためにまず開示請求から、始める方も多くいます。
@@ -3956,7 +3956,7 @@ URL: https://yhoshi-lawfirm.github.io/gyosei-joho.html
 ---
 
 # いじめ問題と重大事態の調査｜学校への対応の進め方｜星雄介法律事務所
-URL: https://yhoshi-lawfirm.github.io/gakko-ijime.html
+URL: https://yhoshi-lawfirm.com/gakko-ijime.html
 
 いじめと法律
 2013年に施行された「いじめ防止対策推進法」は、いじめを児童生徒が一定の人間関係にある他の児童生徒から、心理的・物理的な影響を受け、心身の苦痛を感じているもの、と定義しています。暴力や暴言だけでなく無視、仲間はずれ、持ち物を隠すこと、SNSでの悪口なども含まれます。加害者に悪意があったかどうかは問われません。
@@ -4029,7 +4029,7 @@ SNSのメッセージ画面を保存します。URLや投稿日時、相手の�
 ---
 
 # ネットいじめ・SNS誹謗中傷の削除と投稿者の特定｜星雄介法律事務所
-URL: https://yhoshi-lawfirm.github.io/gakko-net.html
+URL: https://yhoshi-lawfirm.com/gakko-net.html
 
 ネットいじめへの対応
 SNSやメッセージアプリでのいじめは書き込みが、すぐに広がり、後から消されることもあります。まず画面を日付や投稿者がわかる形で保存してください。投稿者が匿名の場合は、プロバイダなどに対する、発信者情報の開示請求により、特定できる場合があります。書き込みの削除を運営会社に求める方法もあります。
@@ -4050,7 +4050,7 @@ SNSやメッセージアプリでのいじめは書き込みが、すぐに広�
 ---
 
 # 退学処分・体罰・学校事故への対応｜学校の法的責任｜星雄介法律事務所
-URL: https://yhoshi-lawfirm.github.io/gakko-taigaku.html
+URL: https://yhoshi-lawfirm.com/gakko-taigaku.html
 
 退学・自主退学の勧告を受けたとき
 学校から「自主退学」を勧められたり、退学処分を告げられたりしたときは、すぐに承諾しないでください。一度、退学届を提出すると取り戻すのが難しくなります。
@@ -4094,7 +4094,7 @@ URL: https://yhoshi-lawfirm.github.io/gakko-taigaku.html
 ---
 
 # 学校での法教育の授業｜大学・小中高の講師依頼｜弁護士 星雄介
-URL: https://yhoshi-lawfirm.github.io/koshi-hokyoiku.html
+URL: https://yhoshi-lawfirm.com/koshi-hokyoiku.html
 
 講師業について
 大学受験予備校で長年、教壇に立ってきました。大勢の前で難しい内容を、限られた時間で分かりやすく伝える仕事を続けてきた経験を生かし、学校での法教育の授業と、企業や自治体での法務研修の講師をお引き受けしています。
@@ -4119,7 +4119,7 @@ URL: https://yhoshi-lawfirm.github.io/koshi-hokyoiku.html
 ---
 
 # 企業・自治体の法務研修の講師依頼｜契約・ハラスメント・コンプライアンス｜弁護士 星雄介
-URL: https://yhoshi-lawfirm.github.io/koshi-kenshu.html
+URL: https://yhoshi-lawfirm.com/koshi-kenshu.html
 
 企業・自治体での研修のテーマ例
 テーマ対象内容
