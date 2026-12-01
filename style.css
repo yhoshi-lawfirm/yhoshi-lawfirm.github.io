@@ -320,3 +320,5 @@ body[data-t=hiyo]{--scene:url(img/scene-fee.svg)}
 body[data-t=yoyaku]{--scene:url(img/scene-yoyaku.svg)}
 body[data-t=access]{--scene:url(img/scene-access.svg)}
 body[data-t=privacy]{--scene:url(img/scene-privacy.svg)}
+.still.own img{filter:none}
+.still.own::after{background:linear-gradient(to bottom,rgba(13,14,16,.35),rgba(13,14,16,0) 18%,rgba(13,14,16,0) 82%,rgba(13,14,16,.5))}
