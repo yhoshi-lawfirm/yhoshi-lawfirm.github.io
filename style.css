@@ -310,3 +310,5 @@ body[data-t] .hero:not(.herotop)+.still{margin-top:0;border-top:0}
 .cta-f{margin:0;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-family:var(--head);color:#EFE8DA;font-size:1.3125rem}
 .cta-f i{font-style:normal;color:var(--ac)}
 .sj-s{gap:8px 20px}.sj-s li{position:relative}.sj-s li+li::before{position:absolute;left:-16px;top:50%;transform:translateY(-50%);margin:0}
+.still.bright img{filter:saturate(1) contrast(1.04) brightness(1)}
+.still.bright::after{background:radial-gradient(ellipse at center,rgba(0,0,0,0) 60%,rgba(0,0,0,.35) 100%)}
