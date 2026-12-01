@@ -194,3 +194,4 @@ html.pz body{overflow-wrap:anywhere}
 html.pz img,html.pz iframe,html.pz svg,html.pz video{max-width:100%}
 html.pz footer a,html.pz main b,html.pz main a{white-space:normal!important}
 html.pz main b[style*="min-width"]{min-width:0!important}
+@media(min-width:520px){.grid.g2{grid-template-columns:repeat(2,1fr)}}
