@@ -21,4 +21,5 @@
 | 面談のご予約 | https://unsplash.com/photos/2cJVTFmoON8 | photo-1791342353308-0388fc254e0c |
 
 挿絵(img/*.svg)は、このサイトのために新たに描いたオリジナルの線画。
-弁護士の写真(hoshi-*.jpg)・藤本弁護士の写真(fujimoto.jpg)は本人提供。
+星弁護士の写真(hoshi-*.jpg)は星弁護士から提供されたもの。
+藤本弁護士の写真(fujimoto.jpg)は、撮影者・掲載の了承の範囲を星弁護士が確認すること。
