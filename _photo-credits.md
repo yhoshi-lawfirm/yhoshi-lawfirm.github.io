@@ -1,0 +1,24 @@
+# ホームページで使用している写真の出典と利用条件の記録(非公開)
+
+確認日:2026-12-02
+利用条件:Unsplash License(https://unsplash.com/license)
+各写真の公式ページで「Unsplashライセンスの下、無料で利用可能」と表示され、有料のUnsplash+ではないことを確認済み。
+
+| 掲載ページ | 写真の公式ページ | 画像ファイルID |
+|---|---|---|
+| トップ | https://unsplash.com/photos/Bh6u25Qv9qA | photo-1711003596872-aa68f08a4b8e |
+| 刑事事件 | https://unsplash.com/photos/T69Smz0SJ6w | photo-1769029265788-d7921a103403 |
+| 離婚・男女問題 | https://unsplash.com/photos/wYX2MLe-Db0 | photo-1761115138039-ee9c0a42a843 |
+| 相続・遺言 | https://unsplash.com/photos/qmghVZNrrPE | photo-1742155506795-74d6d648c1e4 |
+| 行政事件 | https://unsplash.com/photos/_JEiyOfC2y8 | photo-1636652966850-5ac4d02370e9 |
+| 学校問題 | https://unsplash.com/photos/dFohf_GUZJ0 | photo-1635424239131-32dc44986b56 |
+| 講師業 | https://unsplash.com/photos/g0nVEyiDBAI | photo-1703680968885-22659eb00165 |
+| 取扱分野 | https://unsplash.com/photos/V12FTtOFhRk | photo-1678440515574-0dc75039b8fe |
+| 弁護士費用 | https://unsplash.com/photos/FaTLrG5-ViE | photo-1767972463877-b64ba4283cd0 |
+| 弁護士紹介 | https://unsplash.com/photos/PdDBTrkGYLo | photo-1502700807168-484a3e7889d0 |
+| コラム | https://unsplash.com/photos/zeH-ljawHtg | photo-1505664194779-8beaceb93744 |
+| アクセス | https://unsplash.com/photos/qi2hmCwlhcE | photo-1493515322954-4fa727e97985 |
+| 面談のご予約 | https://unsplash.com/photos/2cJVTFmoON8 | photo-1791342353308-0388fc254e0c |
+
+挿絵(img/*.svg)は、このサイトのために新たに描いたオリジナルの線画。
+弁護士の写真(hoshi-*.jpg)・藤本弁護士の写真(fujimoto.jpg)は本人提供。
