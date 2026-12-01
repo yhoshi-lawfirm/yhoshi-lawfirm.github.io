@@ -173,3 +173,8 @@ header .fz button{min-height:38px;padding:6px 12px;font-size:18px}
 @media(max-width:700px){header .fz{justify-content:center;font-size:16px}header .fz button{min-height:34px;min-width:48px;font-size:16px;padding:4px 10px}}
 header .fz{order:-1;justify-content:flex-end;margin-bottom:-4px}
 @media(max-width:700px){header .fz{order:0;justify-content:center;margin-bottom:0}}
+.cta{margin:40px 0 8px;padding:28px clamp(20px,3vw,36px);background:var(--card);border:2px solid var(--ac);border-radius:14px}
+.cta h2{margin-top:0}
+.cta .ctal{margin:12px 0 20px;padding-left:1.2em}
+.cta .ctal li{margin:6px 0}
+.cta .ctab{margin:0 0 12px}
