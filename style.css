@@ -252,3 +252,9 @@ body[data-t] .herotop .rule{width:56px;height:1px;background:var(--ac);margin:0 
 @media(min-width:801px){body[data-t=hiyo] .hero:not(.herotop)::after{width:min(20vw,300px);right:12px;opacity:.5}}
 body[data-t] input,body[data-t] select,body[data-t] textarea{background:#16171A;color:#E8E2D4;border-color:#4A443A;border-radius:2px}
 body[data-t] input:focus,body[data-t] select:focus,body[data-t] textarea:focus{outline:1px solid var(--ac);border-color:var(--ac)}
+/* 映画のワンシーンのような横長写真(フリー写真:Unsplash License) */
+.still{position:relative;margin:28px calc(50% - 50vw);aspect-ratio:2.39/1;max-height:70vh;overflow:hidden;background:#000;border-top:1px solid #2A2722;border-bottom:1px solid #2A2722}
+.still img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.8) contrast(1.08) brightness(.82)}
+.still::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,rgba(0,0,0,0) 45%,rgba(0,0,0,.55) 100%),linear-gradient(to bottom,rgba(13,14,16,.5),rgba(13,14,16,0) 22%,rgba(13,14,16,0) 78%,rgba(13,14,16,.6))}
+body[data-t] .hero:not(.herotop)+.still{margin-top:0;border-top:0}
+@media(max-width:700px){.still{aspect-ratio:16/9}}
