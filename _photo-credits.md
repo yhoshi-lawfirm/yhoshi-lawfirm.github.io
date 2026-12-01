@@ -22,9 +22,9 @@
 | トップ(私自身のこと・幼少期) | https://unsplash.com/photos/4V0peF90KR4 | photo-1578991131717-c5f8ff4dff06 |
 | トップ(介護) | https://unsplash.com/photos/VsbdJGrjmp8 | photo-1593701805506-523fb08488d7 |
 | トップ(プライベート) | https://unsplash.com/photos/evlkOfkQ5rE | photo-1489599849927-2ee91cede3ba |
-| トップ(予備校講師・大教室) | https://unsplash.com/photos/e_RpjNyMgEM | photo-1526045004414-3e7ed02f9ca1 |
+| トップ(予備校講師・大教室) | https://unsplash.com/photos/phwRbHF6T8Q | photo-1614793319738-bde496bbe85e |
 | トップ(予備校講師・受験勉強) | https://unsplash.com/photos/okUB5th8QtQ | photo-1523380262778-076eb862d38f |
-| トップ(物理との出会い) | https://unsplash.com/photos/0uKaXrG9zaQ | photo-1758685848697-b5fb55f87407 |
+| トップ(物理との出会い) | https://unsplash.com/photos/OPpCbAAKWv8 | photo-1635372722656-389f87a941b7 |
 | トップ(困りごとを抱えているあなたへ) | https://unsplash.com/photos/NqD-Jz6PUHg | photo-1711721954862-7009c23e90d6 |
 
 挿絵(img/*.svg)は、このサイトのために新たに描いたオリジナルの線画。
