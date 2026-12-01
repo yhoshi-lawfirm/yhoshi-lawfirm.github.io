@@ -195,3 +195,60 @@ html.pz img,html.pz iframe,html.pz svg,html.pz video{max-width:100%}
 html.pz footer a,html.pz main b,html.pz main a{white-space:normal!important}
 html.pz main b[style*="min-width"]{min-width:0!important}
 @media(min-width:520px){.grid.g2{grid-template-columns:repeat(2,1fr)}}
+/* ===== 2026-12 全ページ共通:法廷映画の世界観(黒×真鍮) ===== */
+body[data-t]{--bg:#0D0E10;--fg:#E8E2D4;--ac:#C2A36A;--card:#16171A;--line:#34302A;--sub:#A49C8C;--body:"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;--head:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;--onac:#0D0E10;color-scheme:dark}
+body[data-t]::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:70;opacity:.07;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+body[data-t] header{background:rgba(13,14,16,.96);border-bottom:1px solid #2A2722;box-shadow:0 1px 0 rgba(194,163,106,.12)}
+body[data-t] header .logo{font-family:var(--head);font-weight:700;letter-spacing:.08em;color:#EFE8DA}
+body[data-t] nav#nav a{color:#CFC7B6}
+body[data-t] nav#nav a[aria-current]{color:var(--ac)}
+body[data-t] main a{color:var(--ac)}
+body[data-t] h1{font-family:var(--head);font-weight:700;letter-spacing:.06em;color:#F4EEE2}
+body[data-t] h2{font-family:var(--head);font-weight:700;letter-spacing:.06em;border-bottom:1px solid var(--line);position:relative;color:#F1EBDF}
+body[data-t] h2::after{content:"";position:absolute;left:0;bottom:-1px;width:64px;height:1px;background:var(--ac)}
+body[data-t] main{counter-reset:ch}
+body[data-t] main h2{counter-increment:ch}
+body[data-t] main h2::before{content:"CHAPTER " counter(ch,decimal-leading-zero);display:block;font:500 12px/1 "Noto Sans JP",sans-serif;letter-spacing:.32em;color:#8E8676;margin:0 0 12px}
+body[data-t] h3{font-family:var(--head);color:#EFE8DA}
+body[data-t] .box,body[data-t] .grid a,body[data-t] .grid div,body[data-t] .toc{border-radius:2px;border-color:var(--line)}
+body[data-t] .grid a{transition:border-color .2s,transform .2s}
+body[data-t] .grid a:hover{border-color:var(--ac);transform:translateY(-2px)}
+body[data-t] .callout{border-radius:0;border-left:2px solid var(--ac)}
+body[data-t] .btn{border-radius:2px;letter-spacing:.08em;background:var(--ac);color:var(--onac)}
+body[data-t] .btn:hover{background:#D6BA82}
+body[data-t] th{color:#E3CC9C}
+body[data-t] thead th{background:#1C1B17;letter-spacing:.06em}
+body[data-t] .mbar{background:#0D0E10;border-top:1px solid #2A2722}
+body[data-t] footer{border-top:1px solid #2A2722}
+/* 下層ページの冒頭:分野ごとの挿絵をスポットライトのように */
+body[data-t] .hero:not(.herotop){position:relative;isolation:isolate;margin:0 calc(50% - 50vw);padding-left:calc(50vw - 50%);padding-right:calc(50vw - 50%);background:radial-gradient(ellipse at 75% 30%,#211F1B 0%,#0D0E10 70%);border-bottom:1px solid #2A2722}
+body[data-t] .hero:not(.herotop)>*{position:relative;z-index:1}
+body[data-t] .hero:not(.herotop)::after{content:"";position:absolute;z-index:0;right:max(12px,calc(50vw - 640px));top:8%;width:min(42vw,520px);height:84%;background:var(--scene,url(img/scene-court.svg)) center/contain no-repeat;opacity:.9;pointer-events:none}
+body[data-t] .hero .ficon{display:none}
+body[data-t] .hero.hf{grid-template-columns:minmax(0,1fr)}
+body[data-t] .hero:not(.herotop)>div,body[data-t] .hero:not(.herotop)>h1,body[data-t] .hero:not(.herotop)>.lead{max-width:min(60%,760px)}
+body[data-t=keiji]{--scene:url(img/scene-keiji.svg)}
+body[data-t=rikon]{--scene:url(img/scene-rikon.svg)}
+body[data-t=souzoku]{--scene:url(img/scene-souzoku.svg)}
+body[data-t=gyosei]{--scene:url(img/scene-gyosei.svg)}
+body[data-t=gakko]{--scene:url(img/scene-gakko.svg)}
+body[data-t=koshi]{--scene:url(img/scene-koshi.svg)}
+body[data-t=bunya],body[data-t=hiyo]{--scene:url(img/scene-scales.svg)}
+@media(max-width:800px){
+ body[data-t] .hero:not(.herotop){padding-top:min(52vw,250px)}
+ body[data-t] .hero:not(.herotop)::after{left:50%;right:auto;transform:translateX(-50%);top:16px;width:min(70vw,330px);height:min(46vw,220px)}
+ body[data-t] .hero:not(.herotop)>div,body[data-t] .hero:not(.herotop)>h1,body[data-t] .hero:not(.herotop)>.lead{max-width:none}
+}
+/* トップの最初の画面 */
+body[data-t] .herotop{background:radial-gradient(ellipse at 30% 40%,#24221E 0%,#0D0E10 70%);border-bottom:1px solid #2A2722}
+body[data-t] .herotop .hp{border-radius:2px;box-shadow:0 30px 60px rgba(0,0,0,.6)}
+body[data-t] .herotop .firm{color:var(--ac);font-weight:700;letter-spacing:.12em;font-size:clamp(22px,2.2vw,32px);margin-bottom:22px}
+body[data-t] .herotop .eyebrow{font:500 13px/1 "Noto Sans JP",sans-serif;letter-spacing:.32em;color:#8E8676;margin:0 0 14px}
+body[data-t] .herotop .catch{font-weight:700;font-size:clamp(40px,5vw,76px);line-height:1.35;letter-spacing:.06em;color:#F4EEE2}
+body[data-t] .herotop .rule{width:56px;height:1px;background:var(--ac);margin:0 0 20px}
+.frieze{height:90px;margin:-28px calc(50% - 50vw) 28px;background:url(img/band-columns.svg) center bottom/auto 100% repeat-x;opacity:.8;border-bottom:1px solid #2A2722}
+@media(max-width:700px){body[data-t] .herotop .eyebrow,body[data-t] .herotop .rule{align-self:center}body[data-t] .herotop .eyebrow{font-size:11px;letter-spacing:.2em;white-space:nowrap;text-align:center}body[data-t] .herotop .catch{font-size:clamp(34px,9vw,44px)}.frieze{height:56px}}
+.box .grid{clear:both}
+@media(min-width:801px){body[data-t=hiyo] .hero:not(.herotop)::after{width:min(20vw,300px);right:12px;opacity:.5}}
+body[data-t] input,body[data-t] select,body[data-t] textarea{background:#16171A;color:#E8E2D4;border-color:#4A443A;border-radius:2px}
+body[data-t] input:focus,body[data-t] select:focus,body[data-t] textarea:focus{outline:1px solid var(--ac);border-color:var(--ac)}
