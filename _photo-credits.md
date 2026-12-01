@@ -13,7 +13,7 @@
 | 行政事件 | https://unsplash.com/photos/_JEiyOfC2y8 | photo-1636652966850-5ac4d02370e9 |
 | 学校問題 | https://unsplash.com/photos/dFohf_GUZJ0 | photo-1635424239131-32dc44986b56 |
 | 講師業 | https://unsplash.com/photos/g0nVEyiDBAI | photo-1703680968885-22659eb00165 |
-| 取扱分野 | (写真ではなく当事務所オリジナルのイラスト img/themis.jpg) | - |
+| 取扱分野 | https://unsplash.com/photos/xeXWGPRPP1g | photo-1607179885507-45521268659c |
 | 弁護士費用 | https://unsplash.com/photos/FaTLrG5-ViE | photo-1767972463877-b64ba4283cd0 |
 | 弁護士紹介 | https://unsplash.com/photos/PdDBTrkGYLo | photo-1502700807168-484a3e7889d0 |
 | コラム | https://unsplash.com/photos/zeH-ljawHtg | photo-1505664194779-8beaceb93744 |
@@ -31,4 +31,4 @@
 星弁護士の写真(hoshi-*.jpg)は星弁護士から提供されたもの。
 藤本弁護士の写真(fujimoto.jpg)は、撮影者・掲載の了承の範囲を星弁護士が確認すること。
 
-取扱分野の正義の女神(テミス)の画像について:既存の写真・彫刻・イラストを元にせず、このサイトのために図形を組み合わせて一から描いたオリジナルのイラスト(2026-12-02作成、元データ img/themis.svg は作業記録として別途保管)。
+像の写真について:取扱分野の正義の女神像は、ロンドン中央刑事裁判所(オールド・ベイリー)のドーム上の像(F. W. ポメロイ作、1906年設置。作者は1924年没)で、像自体の著作権の保護期間は満了している。屋外に恒常的に設置された美術品でもある。サイト上ではセピア調の白黒・陰影強調の加工をして表示(Unsplash Licenseは加工を認めている)。
