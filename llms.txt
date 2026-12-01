@@ -49,6 +49,8 @@
 - [弁護士費用](https://yhoshi-lawfirm.com/hiyo.html): 法律相談料と分野ごとの着手金・報酬金の目安
 - [面談のご予約](https://yhoshi-lawfirm.com/yoyaku.html)
 - [アクセス](https://yhoshi-lawfirm.com/access.html): 所在地、地図、中野駅からの案内
+- [弁護士紹介](https://yhoshi-lawfirm.com/lawyers.html): 代表弁護士 星雄介(第一東京弁護士会)の略歴と、提携弁護士 藤本顯人(クラリア法律事務所)の紹介
+- [個人情報保護方針](https://yhoshi-lawfirm.com/privacy.html)
 
 ## 弁護士について
 弁護士・星雄介は財閥系総合商社出身の理系の弁護士。上智大学法学部および法科大学院の非常勤講師、大学受験予備校の物理講師も務める。予備校で培った、人前で話し、わかりやすく伝える力が強み。
