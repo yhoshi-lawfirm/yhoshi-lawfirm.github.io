@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400"><defs><linearGradient id="sp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C2A36A" stop-opacity=".22"/><stop offset="1" stop-color="#C2A36A" stop-opacity="0"/></linearGradient></defs><polygon points="300,0 150,400 450,400" fill="url(#sp)"/><g fill="none" stroke="#C2A36A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M300 170c-40-22-110-24-170-8v170c60-16 130-14 170 8z"/><path d="M300 170c40-22 110-24 170-8v170c-60-16-130-14-170 8z"/><line x1="300" y1="170" x2="300" y2="340"/>
+<path d="M150 205 c40-8 90-8 130 2" stroke-opacity=".45"/><path d="M320 207 c40-10 90-10 130-2" stroke-opacity=".45"/>
+<path d="M150 230 c40-8 90-8 130 2" stroke-opacity=".45"/><path d="M320 232 c40-10 90-10 130-2" stroke-opacity=".45"/>
+<path d="M150 255 c40-8 90-8 130 2" stroke-opacity=".45"/><path d="M320 257 c40-10 90-10 130-2" stroke-opacity=".45"/>
+<path d="M150 280 c40-8 90-8 130 2" stroke-opacity=".45"/><path d="M320 282 c40-10 90-10 130-2" stroke-opacity=".45"/>
+<path d="M470 60c-40 30-80 90-100 150 30-20 60-60 80-110-10 40-30 80-60 110 40-20 70-70 80-150z"/><line x1="370" y1="210" x2="350" y2="250"/>
+</g></svg>
