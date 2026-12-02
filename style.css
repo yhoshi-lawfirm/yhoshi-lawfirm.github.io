@@ -206,9 +206,6 @@ body[data-t] main a{color:var(--ac)}
 body[data-t] h1{font-family:var(--head);font-weight:700;letter-spacing:.06em;color:#F4EEE2}
 body[data-t] h2{font-family:var(--head);font-weight:700;letter-spacing:.06em;border-bottom:1px solid var(--line);position:relative;color:#F1EBDF}
 body[data-t] h2::after{content:"";position:absolute;left:0;bottom:-1px;width:64px;height:1px;background:var(--ac)}
-body[data-t] main{counter-reset:ch}
-body[data-t] main h2{counter-increment:ch}
-body[data-t] main h2::before{content:"CHAPTER " counter(ch,decimal-leading-zero);display:block;font:500 12px/1 "Noto Sans JP",sans-serif;letter-spacing:.32em;color:#8E8676;margin:0 0 12px}
 body[data-t] h3{font-family:var(--head);color:#EFE8DA}
 body[data-t] .box,body[data-t] .grid a,body[data-t] .grid div,body[data-t] .toc{border-radius:2px;border-color:var(--line)}
 body[data-t] .grid a{transition:border-color .2s,transform .2s}
