@@ -1,0 +1,38 @@
+# main に変更が公開されるたびに、変更されたページを IndexNow(Bing・Yandex 等)へ自動で通知する。
+# Bing は ChatGPT・Copilot の検索にも使われる。PC や手作業は不要。
+name: IndexNow
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
+      - name: Wait for GitHub Pages to publish
+        run: sleep 90
+      - name: Notify IndexNow
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          KEY=5e80cf581479cc24dc519fc42b12c308
+          HOST=yhoshi-lawfirm.com
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || ! git cat-file -e "$BEFORE" 2>/dev/null; then
+            FILES=$(ls *.html)
+          else
+            FILES=$(git diff --name-only --diff-filter=AM "$BEFORE" HEAD -- '*.html')
+          fi
+          URLS=$(for f in $FILES; do
+            case "$f" in 404.html|google*.html|_backup/*|*/*) continue;; esac
+            if [ "$f" = index.html ]; then echo "https://$HOST/"; else echo "https://$HOST/$f"; fi
+          done | head -n 10000)
+          if [ -z "$URLS" ]; then echo "No changed pages"; exit 0; fi
+          echo "$URLS"
+          JSON=$(printf '%s\n' "$URLS" | python3 -c 'import sys,json;print(json.dumps({"host":"'$HOST'","key":"'$KEY'","keyLocation":"https://'$HOST'/'$KEY'.txt","urlList":[l.strip() for l in sys.stdin if l.strip()]}))')
+          curl -sS -o /dev/null -w "IndexNow HTTP %{http_code}\n" -X POST https://api.indexnow.org/indexnow \
+            -H 'Content-Type: application/json; charset=utf-8' -d "$JSON"
