@@ -24,6 +24,11 @@
 - [示談](https://yhoshi-lawfirm.com/keiji-jidan.html): 刑事事件の示談の進め方、示談金を左右する要素、示談ができないときの方法(供託・贖罪寄付)、不起訴との関係を解説します。
 - [保釈・刑事裁判・執行猶予](https://yhoshi-lawfirm.com/keiji-hoshaku.html): 保釈の仕組みと保証金、刑事裁判の流れ、裁判員裁判、拘禁刑・罰金・執行猶予の違い、判決後の手続を解説します。
 - [性犯罪](https://yhoshi-lawfirm.com/keiji-seihanzai.html): 不同意性交等、不同意わいせつ、痴漢、盗撮など性犯罪事件の特徴、刑の重さ、示談・不起訴を目指す対処法を解説します。
+- [暴行・傷害](https://yhoshi-lawfirm.com/keiji-boko.html): 暴行罪・傷害罪の刑の重さ、けんかやDVなど事件の特徴、正当防衛の主張、示談・不起訴に向けた対処法を解説します。
+- [窃盗・万引き](https://yhoshi-lawfirm.com/keiji-setto.html): 窃盗罪・万引きの刑の重さ、逮捕されやすい場合、微罪処分や不起訴の可能性、被害弁償・示談と再犯防止の対処法を解説します。
+- [薬物事件(覚醒剤・大麻)](https://yhoshi-lawfirm.com/keiji-yakubutsu.html): 覚醒剤・大麻の所持・使用の刑の重さ、2024年12月12日施行の大麻の使用罪、捜索や尿検査への対応、治療と再犯防止を解説します。
+- [詐欺・特殊詐欺(受け子・出し子)](https://yhoshi-lawfirm.com/keiji-sagi.html): 詐欺罪の刑の重さ、特殊詐欺の受け子・出し子として問われる責任、勾留の長期化への対応、被害弁償・示談を解説します。
+- [飲酒運転](https://yhoshi-lawfirm.com/keiji-inshu.html): 酒気帯び運転・酒酔い運転の刑罰、車を貸した人・同乗者の責任、免許の取消し・停止、略式罰金の見通しと再犯防止策を解説します。
 - [家族が逮捕されたとき](https://yhoshi-lawfirm.com/keiji-kazoku.html): ご家族が逮捕されたときに、最初にすべきこと、面会(接見)や差入れのルール、勤務先・学校への対応を解説します。
 - [親権・共同親権・親子交流](https://yhoshi-lawfirm.com/rikon-shinken.html): 2026年4月1日施行の共同親権、親権者の決め方、単独親権との違い、親子交流のルールと進め方を解説します。
 - [養育費・婚姻費用](https://yhoshi-lawfirm.com/rikon-yoikuhi.html): 養育費・婚姻費用の算定表の使い方、法定養育費(月2万円)、先取特権、養育費が支払われないときの差押えまでの手順を解説します。
