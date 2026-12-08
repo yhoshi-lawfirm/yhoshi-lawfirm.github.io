@@ -1,3 +1,17 @@
+/* 図(SVG)にカーソルを置いたとき、図の説明(title)が吹き出しで出ないようにする。
+   説明は読み上げ用に aria-label へ移す(本人の指示 2026年12月9日)。 */
+(function(){
+  function f(){
+    var ts=document.querySelectorAll("svg title");
+    for(var i=0;i<ts.length;i++){
+      var t=ts[i],s=t.closest?t.closest("svg"):t.parentNode;
+      if(s&&!s.getAttribute("aria-label")&&t.textContent)s.setAttribute("aria-label",t.textContent);
+      if(s&&t.id&&s.getAttribute("aria-labelledby")===t.id)s.removeAttribute("aria-labelledby");
+      t.parentNode.removeChild(t);
+    }
+  }
+  if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",f);else f();
+})();
 /* スマホ・タブレット:2本指の拡大縮小で、画面全体ではなく文字の大きさを変える。
    文字は画面幅で折り返すので、拡大しても左右にはみ出さない。 */
 (function(){
