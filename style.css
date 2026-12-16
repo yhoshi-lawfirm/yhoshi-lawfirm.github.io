@@ -327,3 +327,8 @@ body[data-t=privacy]{--scene:url(img/scene-privacy.svg)}
 }
 
 .herotop .catch{align-self:center;text-align:center}
+/* スマホ右下の小さな「面談予約」固定ボタン(本人承認 2026-12-16。電話ボタンは出さない) */
+@media(max-width:700px){
+ body[data-t]{padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))!important}
+ body[data-t] .mbar a.m1{flex:none;margin-right:8px;padding:10px 18px;border-radius:999px;font-size:14px;background:var(--ac);color:var(--onac,#fff);border:1px solid var(--ac);box-shadow:0 4px 14px rgba(0,0,0,.5)}
+}
