@@ -327,3 +327,6 @@ body[data-t=privacy]{--scene:url(img/scene-privacy.svg)}
 }
 
 .herotop .catch{align-self:center;text-align:center}
+/* 表の見出しセル(左列)が長いと1行のまま横に伸び、右列が極端に細くなって縦に長い余白ができていたため、折り返しを許可(2026-12-16) */
+tbody th{white-space:normal}
+@media(min-width:701px){tbody th{min-width:6em}}
