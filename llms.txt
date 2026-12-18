@@ -25,6 +25,13 @@
 - [示談](https://yhoshi-lawfirm.com/keiji-jidan.html): 刑事事件の示談の進め方、示談金を左右する要素、示談ができないときの方法(供託・贖罪寄付)、不起訴との関係を解説します。
 - [保釈・刑事裁判・執行猶予](https://yhoshi-lawfirm.com/keiji-hoshaku.html): 保釈の仕組みと保証金、刑事裁判の流れ、裁判員裁判、拘禁刑・罰金・執行猶予の違い、判決後の手続を解説します。
 - [性犯罪](https://yhoshi-lawfirm.com/keiji-seihanzai.html): 不同意性交等、不同意わいせつ、痴漢、盗撮など性犯罪事件の特徴、刑の重さ、示談・不起訴を目指す対処法を解説します。
+- [不同意性交等罪で疑われたら](https://yhoshi-lawfirm.com/keiji-fudoui-seiko.html): 不同意性交等罪(刑法177条)の成立要件、刑の重さ、公訴時効、不起訴を目指す対応を条文にもとづいて解説します。
+- [不同意わいせつ罪で疑われたら](https://yhoshi-lawfirm.com/keiji-fudoui-waisetsu.html): 不同意わいせつ罪(刑法176条)の成立要件、刑の重さ、痴漢(迷惑防止条例違反)との違い、示談・不起訴を目指す対応を解説します。
+- [痴漢で逮捕・疑われたら](https://yhoshi-lawfirm.com/keiji-chikan.html): 痴漢を疑われたときにその場でどうするか、罪名と刑の重さ、示談と前科、無実を主張する場合の注意点を解説します。
+- [盗撮で逮捕・疑われたら](https://yhoshi-lawfirm.com/keiji-tousatsu.html): 盗撮で問われる罪(性的姿態撮影等処罰法)、刑の重さ、スマートフォンのデータの扱い、示談と不起訴を目指す対応を解説します。
+- [性犯罪の示談](https://yhoshi-lawfirm.com/keiji-seihanzai-jidan.html): 性犯罪事件での被害者との示談の流れ、示談書の内容、示談ができないときの対応と、不起訴との関係を解説します。
+- [16歳未満との性行為・SNSでの面会要求で疑われたら](https://yhoshi-lawfirm.com/keiji-16sai-miman.html): 16歳未満の方との性的な行為や、SNSなどでの面会要求・画像の要求について、成立する犯罪と刑の重さ、注意点を解説します。
+- [同意の上だったのに訴えられたら](https://yhoshi-lawfirm.com/keiji-goi-uttae.html): 「同意の上だった」と思っている性行為について、後から被害届を出すと言われたり、示談金を求められたりしたときの対応を解説します。
 - [暴行・傷害](https://yhoshi-lawfirm.com/keiji-boko.html): 暴行罪・傷害罪の刑の重さ、けんかやDVなど事件の特徴、正当防衛の主張、示談・不起訴に向けた対処法を解説します。
 - [窃盗・万引き](https://yhoshi-lawfirm.com/keiji-setto.html): 窃盗罪・万引きの刑の重さ、逮捕されやすい場合、微罪処分や不起訴の可能性、被害弁償・示談と再犯防止の対処法を解説します。
 - [薬物事件(覚醒剤・大麻)](https://yhoshi-lawfirm.com/keiji-yakubutsu.html): 覚醒剤・大麻の所持・使用の刑の重さ、2024年12月12日施行の大麻の使用罪、捜索や尿検査への対応、治療と再犯防止を解説します。
