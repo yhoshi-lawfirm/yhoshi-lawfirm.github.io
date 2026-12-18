@@ -400,3 +400,58 @@ td .ln{display:block}td .ln+.ln{margin-top:.55em}
 @media(max-width:700px){.still.slim{aspect-ratio:2.6/1}}
 .cmp.c3{grid-template-columns:repeat(3,1fr)}
 @media(max-width:700px){.cmp.c3{grid-template-columns:1fr}.ic3{grid-template-columns:1fr 1fr;gap:10px}.ic3>div{padding:12px 11px 10px}.ic3 svg{width:28px;height:28px}}
+/* ===== 見た目の刷新(2026-12-18 第2弾) ===== */
+.xbody{max-width:900px;margin-left:auto;margin-right:auto}
+.xbody p{line-height:2}
+.xbody>p b,.xbody td b,.xbody .ans p b{background:linear-gradient(transparent 62%,color-mix(in srgb,var(--ac) 38%,transparent) 62%);padding:0 2px}
+/* 見出し:番号つきの帯 */
+.xbody{counter-reset:h2n}
+body[data-t] .xbody>h2{counter-increment:h2n;display:flex;align-items:center;gap:14px;margin:64px 0 22px;padding:16px 20px;border:0;border-left:6px solid var(--ac);border-radius:0 10px 10px 0;background:linear-gradient(90deg,color-mix(in srgb,var(--ac) 22%,transparent),color-mix(in srgb,var(--ac) 4%,transparent) 70%,transparent);font-size:2.2rem;line-height:1.45}
+body[data-t] .xbody>h2::before{content:counter(h2n,decimal-leading-zero);flex:0 0 auto;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--ac);color:var(--onac,#111);font:700 1.5rem/1 var(--body);letter-spacing:0}
+body[data-t] .xbody>h2::after{display:none}
+@media(max-width:700px){body[data-t] .xbody>h2{font-size:1.85rem;padding:12px 14px;gap:10px;margin-top:52px}body[data-t] .xbody>h2::before{width:36px;height:36px;font-size:1.25rem}}
+/* 要点:大きな番号カード */
+.callout:has(ul.sum){border-left:0;border-radius:14px;padding:22px 22px 20px;background:linear-gradient(135deg,color-mix(in srgb,var(--ac) 16%,var(--card)),var(--card));border:1px solid color-mix(in srgb,var(--ac) 45%,transparent)}
+.callout:has(ul.sum)>b:first-child{display:block;font:700 1.75rem/1.4 var(--head);color:var(--ac);margin-bottom:4px}
+.callout ul.sum{counter-reset:sm;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px;margin-top:12px}
+.callout ul.sum li{counter-increment:sm;margin:0;padding:44px 16px 14px;background:var(--bg);border:1px solid var(--line);border-radius:10px;line-height:1.75;font-size:1.38rem}
+.callout ul.sum li::before{content:counter(sm);left:16px;top:12px;width:26px;height:26px;border:0;transform:none;border-radius:50%;background:var(--ac);color:var(--onac,#111);font:700 1.3rem/26px var(--body);text-align:center}
+.callout ul.sum li:last-child{margin:0}
+/* 目次:ボタン型 */
+body[data-t] .toc{border-radius:14px;padding:18px 20px}
+.toc ol{columns:auto!important;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px;list-style:none;padding:0!important;counter-reset:tc}
+.toc ol li{counter-increment:tc;margin:0}
+.toc ol li a{display:flex!important;align-items:center;gap:10px;height:100%;padding:10px 12px!important;border:1px solid var(--line);border-radius:8px;background:var(--bg);text-decoration:none;line-height:1.5}
+.toc ol li a::before{content:counter(tc,decimal-leading-zero);flex:0 0 auto;font:700 1.15rem/1 var(--body);color:var(--ac)}
+.toc ol li a:hover{border-color:var(--ac)}
+/* 表(項目・内容)をPCでもカードの並びに */
+table.kv,table.kv tbody{display:block;width:auto;background:none;border:0}
+table.kv thead{display:none}
+table.kv tbody{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+table.kv tr{display:block;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--ac);border-radius:10px;overflow:hidden}
+table.kv tbody th,table.kv td{display:block;border:0;white-space:normal;background:none}
+table.kv tbody th{padding:12px 16px 4px;color:var(--ac);font:700 1.5rem/1.5 var(--head)}
+table.kv td{padding:4px 16px 14px;font-size:1.36rem;line-height:1.85}
+.tw:has(table.kv){overflow:visible}
+@media(max-width:700px){table.kv tbody{grid-template-columns:1fr;gap:10px}table.kv tr{border-left:1px solid var(--line)}}
+/* 手順リストをカードに */
+.xbody .steps li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px 14px 62px;margin-bottom:12px}
+.xbody .steps li:before{left:14px;top:14px}
+.xbody .steps li:after{display:none}
+/* よくあるご質問:Q&A */
+.qa2{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0}
+.xbody .qa2 h3{border:0;margin:0 0 10px;padding:0 0 0 44px;position:relative;font-size:1.55rem}
+.xbody .qa2 h3::before,.qa2 .ans::before{position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font:700 1.35rem/1 var(--body)}
+.xbody .qa2 h3::before{content:"Q";background:var(--ac);color:var(--onac,#111)}
+.qa2 .ans{position:relative;padding-left:44px}
+.qa2 .ans::before{content:"A";border:2px solid var(--ac);color:var(--ac)}
+.qa2 .ans p:last-child{margin-bottom:0}
+.qa details{border-radius:12px!important;padding:0 18px!important}
+.qa summary{padding-left:44px!important;position:relative}
+.qa summary::before{content:"Q";position:absolute;left:0;top:50%;margin-top:-16px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--ac);color:var(--onac,#111);font:700 1.35rem/1 var(--body)}
+.qa details>p{position:relative;padding-left:44px}
+.qa details>p:first-of-type::before{content:"A";position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;border:2px solid var(--ac);color:var(--ac);font:700 1.25rem/1 var(--body)}
+/* 図の枠を目立たせる */
+.dg{border:1px solid color-mix(in srgb,var(--ac) 40%,var(--line));box-shadow:0 8px 28px rgba(0,0,0,.25)}
+.dg>.dgt{font-size:1.65rem}
+body[data-t]:not([data-t=top]) main>.callout,body[data-t]:not([data-t=top]) main>h2,body[data-t]:not([data-t=top]) main>ul.pts,body[data-t]:not([data-t=top]) main>.grid,body[data-t]:not([data-t=top]) main>aside.cta{max-width:900px;margin-left:auto;margin-right:auto}
