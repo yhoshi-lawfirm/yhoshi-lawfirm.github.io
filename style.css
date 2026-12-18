@@ -330,3 +330,73 @@ body[data-t=privacy]{--scene:url(img/scene-privacy.svg)}
 /* 表の見出しセル(左列)が長いと1行のまま横に伸び、右列が極端に細くなって縦に長い余白ができていたため、折り返しを許可(2026-12-16) */
 tbody th{white-space:normal}
 @media(min-width:701px){tbody th{min-width:6em}}
+/* ===== 読みやすさ(2026-12-18):要点リスト・表のカード化・図解部品 ===== */
+.xbody>p,.xbody p{margin:0 0 1.05em}
+.callout ul.sum{list-style:none;margin:10px 0 0;padding:0}
+.callout ul.sum li{position:relative;padding:0 0 0 1.7em;margin:0 0 .55em;line-height:1.75}
+.callout ul.sum li:last-child{margin-bottom:0}
+.callout ul.sum li::before{content:"";position:absolute;left:.15em;top:.55em;width:.75em;height:.42em;border-left:3px solid var(--ac);border-bottom:3px solid var(--ac);transform:rotate(-45deg)}
+td .ln{display:block}td .ln+.ln{margin-top:.55em}
+@media(max-width:700px){
+ table.kv,table.kv tbody,table.kv tr,table.kv th,table.kv td{display:block;width:auto}
+ table.kv thead{display:none}
+ table.kv{background:none;border:0}
+ table.kv tr{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--ac);border-radius:8px;margin:0 0 12px;overflow:hidden}
+ table.kv tbody th{border:0;border-bottom:1px solid var(--line);padding:9px 14px;white-space:normal;color:var(--ac)}
+ table.kv td{border:0;padding:10px 14px 12px}
+}
+/* 図解部品 */
+.dg{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 18px 14px}
+.dg>.dgt{display:block;font:700 1.45rem/1.5 var(--head);color:var(--ac);margin:0 0 12px}
+.dg>.dgc{display:block;font-size:1.25rem;color:var(--sub);margin-top:10px;line-height:1.6}
+/* 流れ(フロー) */
+.flow{display:flex;flex-wrap:nowrap;gap:0;margin:0;padding:0;list-style:none;counter-reset:f}
+.flow>li{flex:1 1 0;min-width:0;position:relative;background:var(--bg);border:2px solid var(--line);border-radius:10px;padding:12px 10px 10px;text-align:center;counter-increment:f}
+.flow>li+li{margin-left:26px}
+.flow>li+li::before{content:"";position:absolute;left:-21px;top:50%;margin-top:-8px;border:8px solid transparent;border-left:12px solid var(--ac)}
+.flow>li b{display:block;font:700 1.4rem/1.45 var(--head);color:var(--fg)}
+.flow>li small{display:block;font-size:1.2rem;line-height:1.5;color:var(--sub);margin-top:4px}
+.flow>li em{display:inline-block;font-style:normal;font:700 1.15rem/1 var(--body);background:var(--ac);color:var(--onac,#fff);border-radius:20px;padding:5px 10px;margin-bottom:6px}
+.flow>li.hl{border-color:var(--ac)}
+@media(max-width:700px){
+ .flow{flex-direction:column}
+ .flow>li{text-align:left;padding:10px 14px}
+ .flow>li+li{margin:22px 0 0}
+ .flow>li+li::before{left:50%;top:-20px;margin:0 0 0 -8px;border:8px solid transparent;border-top:12px solid var(--ac)}
+ .flow>li em{margin:0 8px 4px 0}
+ .flow>li b{display:inline}
+}
+/* 分かれ道(比較) */
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cmp>div{background:var(--bg);border:2px solid var(--line);border-radius:10px;padding:12px 14px}
+.cmp>div.hl{border-color:var(--ac)}
+.cmp>div>b{display:block;font:700 1.45rem/1.45 var(--head);color:var(--ac);margin-bottom:6px}
+.cmp ul{margin:0;padding-left:1.2em;font-size:1.32rem;line-height:1.7}
+.cmp ul li+li{margin-top:.3em}
+@media(max-width:700px){.cmp{grid-template-columns:1fr}}
+/* 割合の帯 */
+.ratio{margin:0 0 14px}.ratio:last-of-type{margin-bottom:0}
+.ratio>span.l{display:block;font:700 1.3rem/1.5 var(--body);margin-bottom:5px}
+.ratio .rbar{display:flex;border-radius:8px;overflow:hidden;border:1px solid var(--line)}
+.ratio .rbar i{display:block;font-style:normal;padding:8px 6px;text-align:center;font:700 1.25rem/1.35 var(--body);background:var(--bg);color:var(--fg);min-width:0}
+.ratio .rbar i.a{background:var(--ac);color:var(--onac,#fff)}
+.ratio .rbar i+i{border-left:1px solid var(--line)}
+/* 期限の目盛り */
+.dtl{list-style:none;margin:0;padding:0 0 0 6px}
+.dtl>li{position:relative;padding:0 0 16px 30px;border-left:3px solid var(--line);margin-left:8px}
+.dtl>li:last-child{border-left-color:transparent;padding-bottom:0}
+.dtl>li::before{content:"";position:absolute;left:-10px;top:3px;width:14px;height:14px;border-radius:50%;background:var(--ac);border:3px solid var(--card)}
+.dtl>li em{display:inline-block;font-style:normal;font:700 1.2rem/1 var(--body);background:var(--ac);color:var(--onac,#fff);border-radius:20px;padding:5px 10px;margin:0 8px 4px 0}
+.dtl>li b{font:700 1.4rem/1.5 var(--head)}
+.dtl>li small{display:block;font-size:1.25rem;color:var(--sub);line-height:1.6;margin-top:2px}
+/* アイコン付きの要点カード */
+.ic3{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.ic3>div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:14px 14px 12px}
+.ic3 svg{width:34px;height:34px;color:var(--ac);display:block;margin-bottom:6px}
+.ic3 b{display:block;font:700 1.4rem/1.45 var(--head);margin-bottom:4px}
+.ic3 small{display:block;font-size:1.25rem;line-height:1.65;color:var(--sub)}
+/* 下層ページの写真(細め) */
+.still.slim{aspect-ratio:4/1}
+@media(max-width:700px){.still.slim{aspect-ratio:2.6/1}}
+.cmp.c3{grid-template-columns:repeat(3,1fr)}
+@media(max-width:700px){.cmp.c3{grid-template-columns:1fr}.ic3{grid-template-columns:1fr 1fr;gap:10px}.ic3>div{padding:12px 11px 10px}.ic3 svg{width:28px;height:28px}}
