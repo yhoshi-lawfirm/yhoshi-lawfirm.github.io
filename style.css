@@ -464,6 +464,10 @@ body[data-t]:not([data-t=top]) main>.callout,body[data-t]:not([data-t=top]) main
 .xbody>.grp::after{content:"";flex:1;height:2px;background:color-mix(in srgb,var(--ac) 45%,transparent)}
 .xbody>.grp span{flex:0 1 auto}
 @media(max-width:700px){.xbody>.grp{margin:64px 0 -30px;font-size:1.1rem;gap:10px}}
-.toc ol li.sub{counter-increment:none}
 .toc ol li.sub a{border-style:dashed}
-.toc ol li.sub a::before{content:"詳しいページ";font-size:.85rem;padding:3px 7px;border-radius:4px;background:color-mix(in srgb,var(--ac) 18%,transparent)}
+.toc ol li.sub a::after{content:"詳しいページ";margin-left:auto;flex:0 0 auto;font-size:.85rem;padding:3px 7px;border-radius:4px;background:color-mix(in srgb,var(--ac) 18%,transparent)}
+.xbody>.subp{margin:0 0 8px;padding:18px 20px;border:1px dashed var(--ac);border-radius:10px;background:color-mix(in srgb,var(--ac) 6%,transparent)}
+.xbody>.subp p{margin:0 0 14px}
+.xbody>.subp .btn{margin:0}
+.xbody h4{font-size:1.4rem;margin:22px 0 6px}
+.xbody>h2+*+h3,.xbody h3[id]{margin-top:40px}
