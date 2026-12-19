@@ -469,3 +469,4 @@ body[data-t]:not([data-t=top]) main>.callout,body[data-t]:not([data-t=top]) main
 .xbody>.subp .btn{margin:0}
 .xbody h4{font-size:1.4rem;margin:22px 0 6px}
 .xbody>h2+*+h3,.xbody h3[id]{margin-top:40px}
+.xbody>.subp.in{margin:22px 0 10px}
