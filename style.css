@@ -455,3 +455,4 @@ table.kv td{padding:4px 16px 14px;font-size:1.36rem;line-height:1.85}
 .dg{border:1px solid color-mix(in srgb,var(--ac) 40%,var(--line));box-shadow:0 8px 28px rgba(0,0,0,.25)}
 .dg>.dgt{font-size:1.65rem}
 body[data-t]:not([data-t=top]) main>.callout,body[data-t]:not([data-t=top]) main>h2,body[data-t]:not([data-t=top]) main>ul.pts,body[data-t]:not([data-t=top]) main>.grid,body[data-t]:not([data-t=top]) main>aside.cta{max-width:900px;margin-left:auto;margin-right:auto}
+.callout ul.sum li br:first-child{display:none}

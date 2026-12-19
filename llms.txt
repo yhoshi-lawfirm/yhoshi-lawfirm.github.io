@@ -55,6 +55,7 @@
 - [遺産分割](https://yhoshi-lawfirm.com/souzoku-bunkatsu.html): 遺産分割協議と協議書の作り方、遺産分割調停・審判、特別受益・寄与分、もめやすいポイントを解説します。
 - [相続登記・相続税](https://yhoshi-lawfirm.com/souzoku-fudosan.html): 2024年4月開始の相続登記の義務化、相続土地国庫帰属制度、相続税の基礎控除、預貯金の仮払い制度を解説します。
 - [相続手続の流れ・期限](https://yhoshi-lawfirm.com/souzoku-nagare.html): 亡くなってから相続登記までの手続と期限(3か月・4か月・10か月・3年)を、時系列で解説します。
+- [相続人の範囲と法定相続分](https://yhoshi-lawfirm.com/souzoku-sozokunin.html): 相続人になる人の範囲と順位(配偶者は常に相続人、子・直系尊属・兄弟姉妹の順。民法887条・889条・890条)、法定相続分(民法900条)の割合と具体例、戸籍の集め方(広域交付)と法定相続情報証明制度を解説します。
 - [審査請求・取消訴訟](https://yhoshi-lawfirm.com/gyosei-fufuku.html): 行政処分への不服申立て(審査請求3か月、取消訴訟6か月)の期限、手続の流れ、執行停止、使い分けを解説します。
 - [情報公開・国家賠償・住民訴訟](https://yhoshi-lawfirm.com/gyosei-joho.html): 情報公開請求・個人情報の開示請求の手順と不開示への対処、国家賠償請求の要件と時効、住民監査請求・住民訴訟を解説します。
 - [いじめ・重大事態](https://yhoshi-lawfirm.com/gakko-ijime.html): いじめ防止対策推進法のいじめの定義、重大事態の調査の流れ、証拠の集め方、学校への申入れ方法を解説します。
