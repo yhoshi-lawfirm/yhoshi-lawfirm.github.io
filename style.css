@@ -456,3 +456,17 @@ table.kv td{padding:4px 16px 14px;font-size:1.36rem;line-height:1.85}
 .dg>.dgt{font-size:1.65rem}
 body[data-t]:not([data-t=top]) main>.callout,body[data-t]:not([data-t=top]) main>h2,body[data-t]:not([data-t=top]) main>ul.pts,body[data-t]:not([data-t=top]) main>.grid,body[data-t]:not([data-t=top]) main>aside.cta{max-width:900px;margin-left:auto;margin-right:auto}
 .callout ul.sum li br:first-child{display:none}
+/* 目次の大目次(テーマ)と本文のテーマ区切り */
+.toc ol li.tgh{grid-column:1/-1;counter-increment:none;margin:14px 0 0;padding:6px 2px 6px 12px;border-left:5px solid var(--ac);font-weight:700;font-size:1.35rem;line-height:1.5;color:var(--ink,inherit);background:color-mix(in srgb,var(--ac) 10%,transparent);border-radius:0 6px 6px 0}
+.toc ol li.tgh:first-child{margin-top:4px}
+.xbody>.grp{margin:84px 0 -30px;display:flex;align-items:center;gap:14px;font-weight:700;font-size:1.25rem;letter-spacing:.06em;color:var(--ac)}
+.xbody>.grp::before{content:"テーマ";padding:4px 10px;border-radius:999px;background:var(--ac);color:var(--onac,#fff);font-size:1rem;letter-spacing:.1em}
+.xbody>.grp::after{content:"";flex:1;height:2px;background:color-mix(in srgb,var(--ac) 45%,transparent)}
+.xbody>.grp span{flex:0 1 auto}
+@media(max-width:700px){.xbody>.grp{margin:64px 0 -30px;font-size:1.1rem;gap:10px}}
+.xbody>.subp{margin:0 0 8px;padding:18px 20px;border:1px solid var(--line);border-radius:10px;background:color-mix(in srgb,var(--ac) 6%,transparent)}
+.xbody>.subp p{margin:0 0 14px}
+.xbody>.subp .btn{margin:0}
+.xbody h4{font-size:1.4rem;margin:22px 0 6px}
+.xbody>h2+*+h3,.xbody h3[id]{margin-top:40px}
+.xbody>.subp.in{margin:22px 0 10px}
