@@ -61,6 +61,7 @@
 - [情報公開・国家賠償・住民訴訟](https://yhoshi-lawfirm.com/gyosei-joho.html): 情報公開請求・個人情報の開示請求の手順と不開示への対処、国家賠償請求の要件と時効、住民監査請求・住民訴訟を解説します。
 - [いじめ・重大事態](https://yhoshi-lawfirm.com/gakko-ijime.html): いじめ防止対策推進法のいじめの定義、重大事態の調査の流れ、証拠の集め方、学校への申入れ方法を解説します。
 - [ネットいじめ](https://yhoshi-lawfirm.com/gakko-net.html): ネットいじめ、SNSの誹謗中傷への対応、投稿の保存、削除請求、発信者情報開示請求、損害賠償を解説します。
+- [不登校・転校・学習の保障](https://yhoshi-lawfirm.com/gakko-futoko.html): いじめや学校の環境が原因で登校できなくなったときの学びの選択肢と、いじめによる欠席が「重大事態」にあたる場合の調査を解説します。
 - [退学・体罰・学校事故](https://yhoshi-lawfirm.com/gakko-taigaku.html): 退学勧告・処分への対応、体罰・不適切な指導、学校事故と災害共済給付、学校の安全配慮義務を解説します。
 - [学校での法教育の授業](https://yhoshi-lawfirm.com/koshi-hokyoiku.html): 大学や小中高の学校での法教育の授業の内容(ルール、契約、いじめ、少年事件、模擬裁判など)と進め方、依頼の流れを紹介します。
 - [企業・自治体の法務研修](https://yhoshi-lawfirm.com/koshi-kenshu.html): 企業や自治体での法務研修のテーマ例(契約、ハラスメント、コンプライアンス、個人情報、住民対応)と進め方、依頼の流れを紹介します。
