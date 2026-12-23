@@ -470,3 +470,57 @@ body[data-t]:not([data-t=top]) main>.callout,body[data-t]:not([data-t=top]) main
 .xbody h4{font-size:1.4rem;margin:22px 0 6px}
 .xbody>h2+*+h3,.xbody h3[id]{margin-top:40px}
 .xbody>.subp.in{margin:22px 0 10px}
+
+/* トップページの取扱分野特集(性犯罪) */
+.feat{margin:40px calc(50% - 50vw) 56px;padding:64px max(20px,calc((100vw - 1100px)/2)) 56px;background:radial-gradient(ellipse at 50% 0,#33261A 0%,#1A1613 42%,#121110 100%);border-top:3px solid var(--ac);border-bottom:3px solid var(--ac)}
+.feat-e{margin:0 0 14px;text-align:center;font-weight:700;font-size:1.3rem;letter-spacing:.14em;color:var(--ac)}
+body[data-t] .feat>h2{margin:0 0 22px;padding:0;border:0;text-align:center;font-size:clamp(2.1rem,4.4vw,3.5rem);line-height:1.45}
+body[data-t] .feat>h2::after{display:none}
+.feat>h2 span{display:inline-block}
+.feat-l{margin:0 0 14px;text-align:center;font:700 clamp(1.6rem,2.4vw,2.05rem)/1.8 var(--head)}
+.feat-l b{color:#F0CE8E}
+.feat-s{margin:0 auto 26px;max-width:36em;text-align:center}
+.feat-b{margin:0 0 20px;text-align:center}
+.feat-b small{display:block;margin-top:12px;font-size:1.25rem;color:var(--sub)}
+.feat h2,.feat h3,.feat-q b,.feat-c b,.feat-c em{text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
+.feat-b2{margin:30px 0 0}
+.feat>h3{margin:52px 0 18px;text-align:center;font-size:1.85rem}
+.feat-q,.feat-c,.feat-n{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:0;padding:0;list-style:none}
+.feat-q a,.feat-c a{display:block;padding:18px 20px;background:var(--card);border:1px solid var(--line);text-decoration:none;transition:border-color .2s}
+.feat-q a{position:relative;padding-right:44px;border-left:5px solid var(--ac)}
+.feat-q a::after{content:"";position:absolute;right:20px;top:50%;width:10px;height:10px;margin-top:-6px;border-top:2px solid var(--ac);border-right:2px solid var(--ac);transform:rotate(45deg)}
+.feat-q a:hover,.feat-c a:hover{border-color:var(--ac)}
+.feat-q b,.feat-c b,.feat-n b{display:block;font:700 1.5rem/1.5 var(--head);color:#F4EEE2}
+.feat-q span,.feat-c span,.feat-n span{display:block;margin-top:6px;font-size:1.25rem;line-height:1.7;color:var(--sub)}
+.feat-c em{display:block;margin-top:6px;font-style:normal;font-weight:700;font-size:1.3rem;line-height:1.6;color:#F0CE8E}
+.feat-n{counter-reset:fn}
+.feat-n li{counter-increment:fn;padding:18px 20px;background:var(--card);border:1px solid #8A4A3C}
+.feat-n li::before{content:counter(fn);display:grid;place-items:center;width:34px;height:34px;margin-bottom:10px;border-radius:50%;background:#A9503D;color:#fff;font:700 1.25rem/1 var(--body)}
+.feat .dg{margin:52px 0 0}
+.feat-a{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);margin:52px 0 0;background:var(--card);border:2px solid var(--ac)}
+.feat-a img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.feat-a>div{padding:28px 30px}
+.feat-a h3{font-size:1.85rem}
+.feat-a ul{list-style:none;margin:16px 0 22px;padding:0;font-size:1.3rem;line-height:1.75}
+.feat-a li{padding:10px 0;border-bottom:1px solid var(--line)}
+.feat-a li b{display:block;color:#F0CE8E}
+.feat-a p{margin:0}.feat-a p.note{margin-top:8px}
+.feat-m{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 32px;margin:28px 0 0}
+@media(max-width:900px){.feat-q,.feat-c{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){
+ .feat{padding:40px 16px 36px}
+ .feat-q,.feat-c,.feat-n,.feat-a{grid-template-columns:minmax(0,1fr)}
+ .feat-q,.feat-c,.feat-n{gap:10px}
+ .feat-q{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .feat-q a{display:flex;align-items:center;min-height:76px;padding:12px 28px 12px 12px}
+ .feat-q a::after{right:12px;width:8px;height:8px}
+ .feat-q span{display:none}
+ .feat-c a{padding:14px 16px}
+ .feat>h3,.feat .dg,.feat-a{margin-top:40px}
+ .feat-l,.feat-s{text-align:left}
+ .feat-l br{display:none}
+ .feat-n li{position:relative;padding-left:64px}
+ .feat-n li::before{position:absolute;left:16px;top:18px}
+ .feat-a img{aspect-ratio:4/3;height:auto}
+ .feat-a>div{padding:22px 18px}
+}
