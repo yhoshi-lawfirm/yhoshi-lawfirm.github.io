@@ -524,3 +524,4 @@ body[data-t] .feat>h2::after{display:none}
  .feat-a img{aspect-ratio:4/3;height:auto}
  .feat-a>div{padding:22px 18px}
 }
+body[data-t=shakkin]{--scene:url(img/scene-shakkin.svg)}
